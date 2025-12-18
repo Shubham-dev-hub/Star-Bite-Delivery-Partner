@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1049849384290",
+    "firebase_url": "https://fire-base-demo-25372-default-rtdb.firebaseio.com",
+    "project_id": "fire-base-demo-25372",
+    "storage_bucket": "fire-base-demo-25372.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049849384290:android:9b83cac4348724f620703b",
+        "android_client_info": {
+          "package_name": "com.example.starbitedp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy68lT0xopYIUHH2zrqsOqKYJxtcI5ueU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049849384290:android:907f64d2c7d64e5e20703b",
+        "android_client_info": {
+          "package_name": "com.example.starbiterestaurant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy68lT0xopYIUHH2zrqsOqKYJxtcI5ueU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
